@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+<channel>
+<title><![CDATA[ Sample ]]></title>
+<link><![CDATA[ https://juniperlane.example ]]></link>
+	<item>
+		<g:id><![CDATA[1363]]></g:id>
+		<g:title><![CDATA[Silver Lotus Necklace]]></g:title>
+		<g:description><![CDATA[Crafted from genuine .925 sterling silver and finished in 14 karat gold plating.]]></g:description>
+		<link><![CDATA[https://juniperlane.example/product/silver-lotus-necklace/]]></link>
+		<g:image_link><![CDATA[https://i0.wp.com/juniperlane.example/wp-content/uploads/2026/02/sku-266.jpeg?fit=1512%2C2016]]></g:image_link>
+		<g:additional_image_link><![CDATA[https://i0.wp.com/juniperlane.example/wp-content/uploads/2026/02/sku-266-1.jpeg]]></g:additional_image_link>
+		<g:condition><![CDATA[new]]></g:condition>
+		<g:availability><![CDATA[in_stock]]></g:availability>
+		<g:price><![CDATA[34.99 USD]]></g:price>
+		<g:sale_price></g:sale_price>
+		<g:mpn><![CDATA[SKU-266]]></g:mpn>
+		<g:brand><![CDATA[Juniper Lane]]></g:brand>
+		<g:identifier_exists><![CDATA[no]]></g:identifier_exists>
+		<g:color><![CDATA[Silver]]></g:color>
+		<g:material><![CDATA[Sterling Silver]]></g:material>
+		<g:google_product_category><![CDATA[Apparel & Accessories > Jewelry]]></g:google_product_category>
+		<g:product_type><![CDATA[Shop Jewelry > Necklaces]]></g:product_type>
+	</item>
+	<item>
+		<g:id><![CDATA[1379]]></g:id>
+		<g:title><![CDATA[Flat Cable Chain Necklace]]></g:title>
+		<g:description><![CDATA[Chain.]]></g:description>
+		<link><![CDATA[https://juniperlane.example/product/flat-cable-chain-necklace/?utm_source=feed&utm_medium=google]]></link>
+		<g:image_link><![CDATA[https://juniperlane.example/wp-content/uploads/2026/02/sku-300.jpeg]]></g:image_link>
+		<g:availability><![CDATA[in_stock]]></g:availability>
+		<g:price><![CDATA[49.99 USD]]></g:price>
+		<g:sale_price><![CDATA[39.99 USD]]></g:sale_price>
+		<g:brand><![CDATA[Juniper Lane]]></g:brand>
+		<g:mpn><![CDATA[SKU-300]]></g:mpn>
+		<g:identifier_exists><![CDATA[no]]></g:identifier_exists>
+	</item>
+	<item>
+		<g:id><![CDATA[5775]]></g:id>
+		<g:title><![CDATA[Red Diamond Pendant Necklace]]></g:title>
+		<g:description><![CDATA[Titanium steel serpent. Symbolizes healing and transformation.]]></g:description>
+		<link><![CDATA[http://juniperlane.example/product/red-diamond-pendant-necklace]]></link>
+		<g:image_link><![CDATA[https://juniperlane.example/wp-content/uploads/2026/03/ssv-12.jpg]]></g:image_link>
+		<g:availability><![CDATA[out_of_stock]]></g:availability>
+		<g:price><![CDATA[24.99 USD]]></g:price>
+		<g:sale_price></g:sale_price>
+		<g:brand><![CDATA[Juniper Lane]]></g:brand>
+		<g:gtin><![CDATA[0123456789012]]></g:gtin>
+		<g:identifier_exists><![CDATA[yes]]></g:identifier_exists>
+	</item>
+	<item>
+		<g:id><![CDATA[936]]></g:id>
+		<g:title><![CDATA[Blue Stone Calm Bracelet]]></g:title>
+		<g:description><![CDATA[Encourage emotional healing and stress relief.]]></g:description>
+		<link><![CDATA[https://juniperlane.example/product/blue-stone-calm-bracelet/]]></link>
+		<g:image_link><![CDATA[https://juniperlane.example/wp-content/uploads/2026/01/lar-1.jpg]]></g:image_link>
+		<g:availability><![CDATA[in_stock]]></g:availability>
+		<g:price><![CDATA[89.00 USD]]></g:price>
+		<g:sale_price></g:sale_price>
+		<g:brand><![CDATA[Juniper Lane]]></g:brand>
+	</item>
+	<item>
+		<g:id><![CDATA[4000]]></g:id>
+		<g:title><![CDATA[Gift Box]]></g:title>
+		<g:description><![CDATA[A box.]]></g:description>
+		<link><![CDATA[https://juniperlane.example/product/gift-box/]]></link>
+		<g:image_link><![CDATA[https://juniperlane.example/wp-content/uploads/2026/01/box.jpg]]></g:image_link>
+		<g:availability><![CDATA[preorder]]></g:availability>
+		<g:price><![CDATA[5.00 USD]]></g:price>
+		<g:brand><![CDATA[Juniper Lane]]></g:brand>
+	</item>
+</channel>
+</rss>

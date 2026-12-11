@@ -1,0 +1,224 @@
+{
+ "site": "https://juniperlane.example/",
+ "started_at": "2026-11-02T12:00:00Z",
+ "kb_version": {
+  "pages": 3,
+  "newest_fetch": "2026-11-02T10:47:26Z"
+ },
+ "graph_incomplete_pages": 0,
+ "conditions": {
+  "sells_physical_goods": true,
+  "offers_local_pickup": false,
+  "multiple_locales": false,
+  "ships_internationally": false
+ },
+ "feed": {
+  "source": "https://juniperlane.example/feed/google.xml",
+  "items": 218
+ },
+ "results": {
+  "req-sample-002": {
+   "verdict": "not_met",
+   "severity": "account-suspending",
+   "check_type": "text_present",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/returns/",
+     "observation": "The page says items can be returned but gives no number of days."
+    }
+   ],
+   "decided_by": "python",
+   "fix": "Add the return window to the returns page, for example \"within 30 days of delivery\", and set the same number in Merchant Center.",
+   "owner": "client",
+   "effort": "S"
+  },
+  "req-sample-003": {
+   "verdict": "met",
+   "severity": "account-suspending",
+   "check_type": "text_present",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/returns/",
+     "quote": "Return shipping is paid by the customer unless the item arrived damaged."
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-001": {
+   "verdict": "not_met",
+   "severity": "account-suspending",
+   "check_type": "manual",
+   "evidence": [
+    {
+     "url": "",
+     "observation": "derived from its child conditions"
+    }
+   ],
+   "decided_by": "derived",
+   "fix": "Fix the failing child conditions.",
+   "owner": "client",
+   "effort": "S",
+   "children": [
+    "req-sample-002",
+    "req-sample-003"
+   ]
+  },
+  "req-sample-004": {
+   "verdict": "not_met",
+   "severity": "account-suspending",
+   "check_type": "claims_absent",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/product/moonstone-calm-bracelet/",
+     "quote": "Relieves anxiety and promotes deep, restful sleep."
+    },
+    {
+     "url": "https://juniperlane.example/product/rose-quartz-pendant/",
+     "quote": "Heals emotional wounds."
+    }
+   ],
+   "decided_by": "claude",
+   "fix": "Rewrite both descriptions to describe the stone, the metal and the size. Remove any effect on health, mood or sleep.",
+   "owner": "client",
+   "effort": "M",
+   "note": "2 of 25 sampled products; the same wording may appear on others in the Crystals category."
+  },
+  "req-sample-005": {
+   "verdict": "met",
+   "severity": "account-suspending",
+   "check_type": "contact_consistency",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/contact/",
+     "quote": "hello@juniperlane.example \u00b7 +1 555 0100"
+    },
+    {
+     "url": "https://juniperlane.example/",
+     "observation": "Footer shows the same email and phone number."
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-006": {
+   "verdict": "cannot_verify",
+   "severity": "account-suspending",
+   "check_type": "checkout_flow",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/cart/",
+     "observation": "Cart and checkout pages load; the payment step needs a browser session."
+    }
+   ],
+   "decided_by": "claude",
+   "note": "Add any product to the cart, go to checkout and confirm at least one payment method is offered before the order is placed."
+  },
+  "req-sample-007": {
+   "verdict": "met",
+   "severity": "account-suspending",
+   "check_type": "https_valid",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/",
+     "observation": "All 41 crawled pages load over HTTPS; no mixed content found."
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-008": {
+   "verdict": "cannot_verify",
+   "severity": "account-suspending",
+   "check_type": "account_setting",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/contact/",
+     "quote": "12 Orchard Row, Portland, OR"
+    }
+   ],
+   "decided_by": "claude",
+   "note": "Open Merchant Center > Business info and compare the address there with the one on the contact page."
+  },
+  "req-sample-009": {
+   "verdict": "not_met",
+   "severity": "item-disapproving",
+   "check_type": "values_match",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/product/silver-lotus-necklace/",
+     "observation": "Feed price 34.99 USD; page price $39.99."
+    }
+   ],
+   "decided_by": "python",
+   "fix": "Regenerate the feed after price changes, or set the feed plugin to refresh hourly.",
+   "owner": "developer",
+   "effort": "S",
+   "note": "1 of 25 sampled feed items."
+  },
+  "req-sample-010": {
+   "verdict": "met",
+   "severity": "item-disapproving",
+   "check_type": "values_match",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/product/silver-lotus-necklace/",
+     "observation": "25 of 25 sampled items: feed and page availability agree."
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-011": {
+   "verdict": "not_met",
+   "severity": "item-disapproving",
+   "check_type": "claims_absent",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/product/red-diamond-pendant-necklace/",
+     "quote": "Red Diamond Pendant Necklace"
+    },
+    {
+     "url": "https://juniperlane.example/product/red-diamond-pendant-necklace/",
+     "observation": "Product attribute \"Stone\": cubic zirconia."
+    }
+   ],
+   "decided_by": "claude",
+   "fix": "Rename the product so the title matches the stone (for example \"Red Crystal Pendant Necklace\") and update the feed title.",
+   "owner": "client",
+   "effort": "M"
+  },
+  "req-sample-012": {
+   "verdict": "not_applicable",
+   "severity": "item-disapproving",
+   "check_type": "text_present",
+   "evidence": [
+    {
+     "url": "",
+     "observation": "not applicable: offers_local_pickup=False"
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-013": {
+   "verdict": "met",
+   "severity": "warning",
+   "check_type": "text_present",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/shipping/",
+     "quote": "Orders ship in 1\u20132 business days. Standard delivery: 3\u20135 business days, $4.95."
+    }
+   ],
+   "decided_by": "python"
+  },
+  "req-sample-014": {
+   "verdict": "met",
+   "severity": "warning",
+   "check_type": "image_origin",
+   "evidence": [
+    {
+     "url": "https://juniperlane.example/product/silver-lotus-necklace/",
+     "observation": "10 sampled images: consistent studio background, no overlays, no repeated supplier shots."
+    }
+   ],
+   "decided_by": "claude"
+  }
+ }
+}

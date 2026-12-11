@@ -1,0 +1,6 @@
+id,title,description,link,image_link,availability,price,sale_price,brand,mpn,gtin,identifier_exists
+1363,Silver Lotus Necklace,Crafted from genuine .925 sterling silver.,https://juniperlane.example/product/silver-lotus-necklace/,https://juniperlane.example/a.jpg,in stock,34.99 USD,,Juniper Lane,SKU-266,,no
+1379,Flat Cable Chain Necklace,Chain.,https://juniperlane.example/product/flat-cable-chain-necklace/?utm_source=feed,https://juniperlane.example/b.jpg,in stock,49.99 USD,39.99 USD,Juniper Lane,SKU-300,,no
+5775,Red Diamond Pendant Necklace,Titanium steel serpent.,http://juniperlane.example/product/red-diamond-pendant-necklace,https://juniperlane.example/c.jpg,out of stock,$24.99,,Juniper Lane,,0123456789012,yes
+936,Blue Stone Calm Bracelet,Encourage emotional healing.,https://juniperlane.example/product/blue-stone-calm-bracelet/,https://juniperlane.example/d.jpg,in stock,89.00 USD,,Juniper Lane,,,
+4000,Gift Box,A box.,https://juniperlane.example/product/gift-box/,https://juniperlane.example/e.jpg,preorder,5.00 USD,,Juniper Lane,,,
